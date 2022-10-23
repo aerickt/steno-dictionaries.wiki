@@ -122,7 +122,7 @@ Unfortunately, due to how Plover handles the number key entries using the number
 
 ## Movement keys, keyboard shortcuts, commands
 
-See [commands.json](#commandsjson). Lapwing contains everything from this dictionary by default.
+See [commands.json](https://github.com/aerickt/steno-dictionaries#commandsjson). Lapwing contains everything from this dictionary by default.
 
 ## Punctuation
 
