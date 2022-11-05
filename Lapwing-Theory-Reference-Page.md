@@ -154,7 +154,7 @@ For symbols beyond these where you might require different spacing and capitaliz
 
 > The conventional number system does not work in lapwing-base.json. You will have to delete all entries containing the glue operator and a number (e.g. `{&8}`) if you want to use the conventional number system.
 
-lapwing-base.json has this system by default. See [rh-numpad.json](#rh-numpadjson).
+lapwing-base.json has this system by default. See [rh-numpad.json](https://github.com/aerickt/steno-dictionaries#rh-numpadjson).
 
 ## Fingerspelling
 
