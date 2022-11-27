@@ -158,7 +158,7 @@ lapwing-base.json has this system by default. See [rh-numpad.json](https://githu
 
 ## Fingerspelling
 
-In addition to normal fingerspelling with `*`, using `-FPLT` of `*` will put a period after the letter. `*FPLT` will capitalize the word. `-RBGS` is used for stitching (requires `plover-stitching` plugin).
+In addition to normal fingerspelling with `*`, using `-FPLT` instead of `*` will put a period after the letter. `*FPLT` will capitalize the word. `-RBGS` is used for stitching (requires `plover-stitching` plugin).
 
 Examples:
  - `PW*FPLT/KR*FPLT/*EFPLT` → B.C.E.
