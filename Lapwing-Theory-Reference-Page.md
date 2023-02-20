@@ -277,13 +277,16 @@ Orthography has also largely been preserved with a few exceptions.
  - Words starting with "X" are always written with `KP`
    - `KPAOEU/HRO/TPO*EPB` → xylophone
    - `KPEU` → xi
- - Words beginning with "Y" use `KWR`
+ - Words beginning with "Y" use `KWR` (if there's a conflict, use `KWR*` instead)
    - `KWREP` → yep
    - `KWRERPB` → yearn
    - Other words drop `KWR`
      - `AOU/TPO*R/KWRA` → euphoria
      - `AOUS` → use
      - `UR/KWREUPB` → urine
+ - Ending "ie" uses `AOE`
+   - `KAO/KAOE` → cookie
+   - `WAUBG/KWRAOE` → walkie
  - Words beginning with capital "J" can use `#STKPW` as an alternative to `#SKWR`
    - `#STKPW/TPHEUS` → Janice
    - `#STKPW/PHAEU/KA` → Jamaica
