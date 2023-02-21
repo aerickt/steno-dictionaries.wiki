@@ -714,7 +714,7 @@ Examples:
 
 ### ise spellings
 
-Words spelled with "ise" use `AOEUS` and `AOEUF` when folding in ending sounds.
+Words spelled with "ise" use `AOEUS` or `AOEUF` (when folding in ending sounds).
 
 Examples:
  - `PHAG/PHE/TAOEUS` → magnetise
