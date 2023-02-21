@@ -676,7 +676,7 @@ The following words are a few examples of some of using two or more techniques a
 
 By default `lapwing-base.json` mainly only contains American spellings of words. `lapwing-uk-additions.json` adds UK spellings which is fully compatible and conflict free (with a few exceptions) to `lapwing-base.json`. It allows writing of UK spellings without having to turn dictionaries on and off.
 
-> I have made this dictionary mainly with Canadians and Australians in mind. If you primarily write British spellings, then this dictionary might not be ideal for you.
+> I made this dictionary mainly with Australian and Canadian English in mind. If you primarily write British English and wish to replace all American spellings, then this dictionary might not be ideal for you.
 
 ### Dictionary contents
 
