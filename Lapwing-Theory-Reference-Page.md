@@ -271,6 +271,10 @@ Orthography has also largely been preserved with a few exceptions.
    - `PHEUS/RABL` → miserable
    - `TPHAOEZ` → knees (`TPHAOES` is niece)
    - `SAOEZ` → seize
+ - Words beginning with "al" are written with `AL` despite their pronunciations
+   - `AL/SOE` → also
+   - `AL/SA` → alsa
+   - `AL/TKER` → alder
  - Initial "ph" is represented with `TP*` to differentiate from regular "f"
    - `TPO*E/TOE` → photo
    - `TP*EU/HRO/SO/TP*ER` → philosopher
