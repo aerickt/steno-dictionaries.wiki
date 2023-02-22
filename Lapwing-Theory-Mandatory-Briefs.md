@@ -1,6 +1,6 @@
 # Mandatory Briefs
 
-A (work in progress) list of mandatory briefs in my Lapwing theory.
+A (work in progress) list of mandatory briefs in my Lapwing theory. Also includes briefs that aren't necessarily mandatory but are strongly recommended.
 
 ## a `AEU`
 
