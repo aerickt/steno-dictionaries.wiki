@@ -405,7 +405,7 @@ The following are some other examples of words where `-R` should be kept in the 
  - `TOR/KWRUS` → torus
  - `TPHROR/KWREUFT` → florist
 
-> NOTE: keeping the `-R` in the stroke with the vowel only applies to words where the "R" actually changes the pronunciation of the vowel. For example, the second "R" in "periphera" doesn't change the vowel significantly so it is acceptable to split it as `PE/REU/TP*E/RA`. That said, `PE/REU/TP*ER/KWRA` is also defined as it is somewhat ambiguous.
+>  NOTE: Ending a stroke with `-R` and starting the next stroke with `KWR` is preferred in ambiguous situations.
 
 ### Situations that benefit from dropping unstressed vowels
 
