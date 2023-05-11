@@ -355,6 +355,25 @@ The following are words that unnecessarily use the `KWR` linker:
 
 ## Exceptions to syllabic splitting
 
+### Words that can be written using prefix and/or suffix strokes
+
+Before you attempt to write a word syllabically, it is important to determine if a word can instead be split differently using prefixes and suffixes.
+
+Here are some examples:
+
+ - `TAOEFP/*ER` (teacher)
+ - `HRURBG/*ER` (lurker)
+ - `SEPB/TEPBS/-S` (sentences)
+
+However, do not be too quick to use suffix strokes (especially `*ER`) on previous translations that are not words on their own.
+
+For example, these would be incorrect outlines that *should* be written using syllabic splitting:
+
+ - `SHREPBD/*ER` (slender) ❌
+   - `SHREPB/TKER` ✔️
+ - `AOE/RAT/KWREUBG` (erratic) ❌
+   - `AOE/RA/TEUBG` ✔️
+
 ### Strokes not to be used when starting outlines
 
 Sometimes it is undesirable for the beginning of an outline to use a stroke due to conflicts. For example, `KO/HREBGT` conflicts with the word "collect" and the phrase "could elect". The following chords should not be used as strokes to start an outline.
@@ -474,7 +493,6 @@ For ambiguous situations where it is not clear whether to use suffixes or split 
 As previously mentioned, prefix strokes are not outlines that usually have to be memorized. Most common prefix strokes come about when splitting words syllabically and don't need much thought. For example, "ex-", "super-", and "hetero-" are written as `EBGS`, `SAOU/PER`, and `HE/TER/KWROE`, respectively, as if they were just regular words. With a basic grasp of syllabic splitting, most prefixes should be fairly straightforward.
 
 There are, of course, a few prefixes that are not able to be defined normally due to conflicts such as the ones listed below:
- - `TK*EU` → di-
  - `PW*EU` → bi-
  - `TR*EU` → tri-
  - `AUPB` → on-
