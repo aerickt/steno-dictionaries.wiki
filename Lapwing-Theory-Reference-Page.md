@@ -391,7 +391,7 @@ Instead carry the first stroke far enough so that there is a consonant on the ri
 If the first stroke of an outline is a prefix, there is no need to use a linker chord such as `KWR` on the next stroke:
  - `KOE/OR/TKEU/TPHAEUT` → coordinate
  - `PRE/EPLT` → preempt
- - `TK*EU/AOE/HREBG/TREUBG` - dielectric
+ - `TKEU/AOE/HREBG/TREUBG` - dielectric
  - `TKEUS/AEUBL` → disable
 
 ### Consonant doubling with prefixes
