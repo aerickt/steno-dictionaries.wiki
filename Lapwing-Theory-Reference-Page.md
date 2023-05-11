@@ -376,18 +376,15 @@ For example, these would be incorrect outlines that *should* be written using sy
 
 ### Strokes not to be used when starting outlines
 
-Sometimes it is undesirable for the beginning of an outline to use a stroke due to conflicts. For example, `KO/HREBGT` conflicts with the word "collect" and the phrase "could elect". The following chords should not be used as strokes to start an outline.
- - `KO`
+The following chords should not be used as strokes to start an outline.
  - `O`
  - `E`
  - `U`
  - `EU`
 
 Instead carry the first stroke far enough so that there is a consonant on the right hand and use other means (such as `KWR` linker or suffixes) to complete the word.
- - `KOL/KWREBGT` → collect
  - `EBG/KWRO/TPHO/PHEUBG` → economic
  - `EUL/KWRAOUGS` → illusion
- - `KOT/KWROPB` → cotton
 
 ### `KWR` linker with prefix strokes
 
