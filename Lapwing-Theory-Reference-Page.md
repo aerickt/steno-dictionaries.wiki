@@ -355,6 +355,8 @@ The following are words that unnecessarily use the `KWR` linker:
 
 ## Exceptions to syllabic splitting
 
+**A Plover Discord user harrri#2137 compiled a detailed table of rules to use when splitting syllables. If you are having trouble with splitting syllables, definitely [check it out](https://docs.google.com/spreadsheets/d/1BN-h7AcdPtPUdP2og0USWxpm1DWgLcllTArudPj4i38/edit#gid=775933946)!** 
+
 ### Words that can be written using prefix and/or suffix strokes
 
 Before you attempt to write a word syllabically, it is important to determine if a word can instead be split differently using prefixes and suffixes.
