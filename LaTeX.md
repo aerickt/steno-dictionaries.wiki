@@ -82,3 +82,7 @@ These are written using the number key.
 | `{^ ^}\right>` | `#A*EPBG` | Closing angled bracket. Inserts a space before for readability. |
 | `\left<{^ ^}` | `#AEPBG` | Opening angled bracket. Inserts a space after for readability. |
 | `\to` | `#TO` | Right-pointing arrow. |
+
+## Using the asterisk key
+
+For many of these translations, if you were to press the asterisk as writing them, you would screw up a lot of previously written content. Instead, move the cursor to the end of the translation to backspace everything with the asterisk key.
