@@ -30,9 +30,9 @@ Useful in phrases such as "there are" `THR-R` or "are you" `RU`.
 
 Purely phonetic.
 
-See also: [should](#should-sho) and [would](#would-wo).
+See also: [should](#should-shud) and [would](#would-wud).
 
-## didn't `TK*EUPBT`
+## didn't `TKEUPBT`
 
 `TKEUD/*PBT` will work, however it's not defined. For this common word, I would recommend learning the brief.
 
