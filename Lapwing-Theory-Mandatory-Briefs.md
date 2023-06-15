@@ -26,9 +26,9 @@ Useful in phrases such as "there are" `THR-R` or "are you" `RU`.
 
 `KOPL/PAT` conflicts with "come pat"
 
-## could `KO`
+## could `KUD`
 
-No real reason; the weird spelling of the common word just warrants a short brief (`KOD` and `KUD` are already taken).
+Purely phonetic.
 
 See also: [should](#should-sho) and [would](#would-wo).
 
@@ -100,7 +100,7 @@ Second e is dropped.
 
 ## no `TPHO`
 
-`TPHOE` is for "know".
+`TPHOE` is reserved for "know".
 
 ## of `-F`
 
@@ -122,15 +122,9 @@ How else would you write it.
 
 ^^^
 
-## ones `WUPBZ`
-
-You could also write `WUPB/-S`. This brief is just a little bit faster.
-
-`WUPBS` is already taken by "once" and so `-Z` is used for "ones" (it's also more phonetically sound).
-
 ## ought `OT`
 
-Although every "-ough-" vowel should be written with `AU`, `AUT` is already defined as "aught".
+Although every "-ough-" vowel should be written with `AU with the pronunciation matches`, `AUT` is already defined as "aught".
 
 ## paper `PAEURP`
 
@@ -152,13 +146,11 @@ If I had to write it out it would be `KWES/-FP/KWROPB` which is pretty disgustin
 
 Purely phonetic brief.
 
-## should `SHO`
+## should `SHUD`
 
-Another weirdly spelled word that is given a brief for its common occurrence.
+Purely phonetic.
 
-`SHUD` is available and you might be more comfortable with that. However, `SHO` is useful in some phrases like "should I" `SHOEU`.
-
-See also: [could](#could-ko) and [would](#would-wo).
+See also: [could](#could-kud) and [would](#would-wud).
 
 ## something `S-G`
 
@@ -170,7 +162,7 @@ The obvious choice `THAT` is actually the phrase "that the".
 
 From a beginner's point of view this seems unnecessarily obtuse. If you want to, you could redefine `THAT`. You will find, however, that you will want to brief "that the" at some point.
 
-I would recommend just leaving this as is.
+I would thus recommend just leaving this as is.
 
 ## their `THAEUR`
 
@@ -248,11 +240,11 @@ Useful in phrases such as "with you" `WU` and "with the" `W-T`.
 
 Easy to stroke brief that ties in with `W`.
 
-## would `WO`
+## would `WUD`
 
-Easy to stroke brief.
+Purely phonetic.
 
-See also: [could](#could-ko) and [should](#should-sho).
+See also: [could](#could-kud) and [should](#should-shud).
 
 ## year `KWRAO*ER`
 
