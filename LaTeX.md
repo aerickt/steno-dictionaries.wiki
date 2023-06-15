@@ -85,4 +85,4 @@ These are written using the number key.
 
 ## Using the asterisk key
 
-For many of these translations, if you were to press the asterisk as writing them, you would screw up a lot of previously written content. Instead, move the cursor to the end of the translation to backspace everything with the asterisk key.
+For many of these translations, if you were to press the asterisk immediately after writing them, you would screw up a lot of previously written content. Instead, move the cursor to the end of the translation to backspace everything with the asterisk key.
