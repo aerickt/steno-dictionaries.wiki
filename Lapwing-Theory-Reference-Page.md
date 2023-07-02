@@ -120,6 +120,14 @@ Proper nouns are always written with the number key on the first stroke. Everyth
 
 Unfortunately, due to how Plover handles the number key entries using the number key will not be displayed as shown above. When using the number key, the top row of keys plus `A` and `O` are converted to numbers and are stored as such in the dictionary. Looking up "Bob" in the dictionary will result in `3W0B` instead of `#PWOB`
 
+### Alternative proper noun dictionaries
+
+If you use something like plover-stenotype-extended where you can map the top `S-` key to its own key, you can find this other dictionary for proper nouns:
+
+https://github.com/AshenColors/lapwing-dict-converter/releases/tag/latest_update
+
+If you'd like to use a proper noun prefix stroke instead of a proper noun key, you can use this dictionary and perform a find and replace to insert a prefix stroke.
+
 ## Movement keys, keyboard shortcuts, commands
 
 See [commands.json](https://github.com/aerickt/steno-dictionaries#commandsjson). Lapwing contains everything from this dictionary by default.
