@@ -499,12 +499,6 @@ For ambiguous situations where it is not clear whether to use suffixes or split 
 
 As previously mentioned, prefix strokes are not outlines that usually have to be memorized. Most common prefix strokes come about when splitting words syllabically and don't need much thought. For example, "ex-", "super-", and "hetero-" are written as `EBGS`, `SAOU/PER`, and `HE/TER/KWROE`, respectively, as if they were just regular words. With a basic grasp of syllabic splitting, most prefixes should be fairly straightforward.
 
-There are, of course, a few prefixes that are not able to be defined normally due to conflicts such as the ones listed below:
- - `PW*EU` → bi-
- - `TR*EU` → tri-
- - `AUPB` → on-
- - `AUF` → off-
-
 > NOTE: Words such as "offhand" and "online" can also be written as regular compound words: `OF/HA*PBD`, `OPB/HRAO*EUPB`.
 
 There can also sometimes be multiple entries for the same prefix such as `PRE` and `PRAOE` for "pre-" or `UL/TRA` and `ULT/RA` for "ultra-". Whichever works best for a given situation should be used and multiple options are available if there is ambiguity.
