@@ -1,3 +1,5 @@
+# This page is no longer maintained. Please see the [Lapwing for beginners wiki](https://github.com/aerickt/lapwing-for-beginners/wiki) for a more up-to-date set of learning resources.
+
 # Lapwing Theory
 Lapwing theory is a derivative of Plover's `main.json` that is intended to act as a replacement. Its dictionary, `lapwing-base.json` has over 111k entries and is sufficient for most everyday writing. Lapwing differs from stock Plover theory in a few ways and I have listed core principles on this page.
 
